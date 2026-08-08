@@ -1,0 +1,27 @@
+body{
+    text-align: center;
+    font-family: Arial;
+    background-color: lightblue;
+}
+
+input{
+    width: 200px;
+    padding: 5px;
+}
+
+button{
+    padding: 5px 10px;
+}
+
+ul{
+    list-style-type: none;
+    padding: 0;
+}
+
+li{
+    margin: 10px;
+}
+
+li button{
+    margin-left: 10px;
+}
